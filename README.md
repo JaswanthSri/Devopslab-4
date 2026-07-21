@@ -1,2 +1,2 @@
-# Student Management System
-Modifying the README file
+Developer A added project description.
+Developer B added project description.
